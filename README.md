@@ -33,4 +33,8 @@ Tashkent,A mix of modern skyscrapers and traditional bazaars like Chorsu.
 
 ![Screenshot_2026_01_14_10_55_09_152_com_example_home_work3_info](https://github.com/user-attachments/assets/5b271336-d892-4baf-bec3-7911bf0404d1)
 ![Screenshot_2026_01_14_10_55_18_242_com_example_home_work3_info](https://github.com/user-attachments/assets/492ddbaa-d781-40b8-9c26-a2f9070f1291)
+![Screenshot_2026_01_14_10_57_35_569_com_example_home_work3_info](https://github.com/user-attachments/assets/6ff3c38d-e13e-4f92-8532-8176c24313e3)
+![Screenshot_2026_01_14_10_56_24_839_com_example_home_work3_info](https://github.com/user-attachments/assets/acb8652d-fc59-4a20-9f9e-75c239705c67)
+
+
 
